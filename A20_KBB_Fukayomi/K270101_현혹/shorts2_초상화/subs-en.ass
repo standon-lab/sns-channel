@@ -1,0 +1,23 @@
+[Script Info]
+Title: Hyeonhok Shorts2 en
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Noto Serif CJK KR,96,&H0076C4E8,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,7,3,8,60,60,250,1
+Style: Sub,Noto Sans CJK KR,54,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,4,2,2,70,70,320,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:03.00,Hook,,0,0,0,,Paint Her\Nat Seventy
+
+Dialogue: 0,0:00:00.00,0:00:03.56,Sub,,0,0,0,,He came to paint a seventy-year-\Nold. She looked twenty.
+Dialogue: 0,0:00:03.56,0:00:08.60,Sub,,0,0,0,,Painter Yoon Yi-ho goes to the\NNammun Hotel to paint a seventy-\Nyear-old woman.
+Dialogue: 0,0:00:08.60,0:00:11.06,Sub,,0,0,0,,But the woman who greets him is\Nyoung.
+Dialogue: 0,0:00:11.06,0:00:19.54,Sub,,0,0,0,,His client, Song Jeong-hwa, has\Nnot shown herself in public for\Nover half a century, known to\Nthe world only through her\Nportraits.
+Dialogue: 0,0:00:19.54,0:00:29.89,Sub,,0,0,0,,In an age when a portrait was\Nthe record that left a person's\Nface to the world, what does it\Nmean to ask for a face that is\Nnot your own — the face of\Nseventy?
+Dialogue: 0,0:00:29.89,0:00:34.04,Sub,,0,0,0,,Inside that single request sits\Nall the time she has been\Nhiding.

@@ -1,0 +1,23 @@
+[Script Info]
+Title: Hyeonhok Shorts2 jp
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Noto Serif CJK JP,88,&H0076C4E8,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,7,3,8,60,60,250,1
+Style: Sub,Noto Sans CJK JP,56,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,4,2,2,70,70,320,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:03.00,Hook,,0,0,0,,70歳の姿で\N描いて
+
+Dialogue: 0,0:00:00.00,0:00:05.51,Sub,,0,0,0,,70歳の女性を描きに来たはずが、\N目の前には若い女性がいました。
+Dialogue: 0,0:00:05.51,0:00:12.26,Sub,,0,0,0,,画家のユン・イホは、70歳の女性の肖像\N画を描くために南門ホテルへ向かいます。
+Dialogue: 0,0:00:12.26,0:00:15.63,Sub,,0,0,0,,しかし彼を迎えたのは、若い女性でした。
+Dialogue: 0,0:00:15.63,0:00:24.87,Sub,,0,0,0,,依頼人のソン・ジョンファは、半世紀以上\Nも人前に姿を見せず、肖像画だけで自分の\N存在を知らせてきた人物です。
+Dialogue: 0,0:00:24.87,0:00:36.06,Sub,,0,0,0,,肖像画が、その人の顔を世に残す記録だっ\Nた時代に、今の顔ではなく70歳の顔を残\Nそうとする注文には、どんな意味があるの\Nでしょうか。
+Dialogue: 0,0:00:36.06,0:00:41.51,Sub,,0,0,0,,その一つの注文の中に、彼女が隠してきた\N歳月が入っているのです。

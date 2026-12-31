@@ -1,0 +1,24 @@
+[Script Info]
+Title: Hyeonhok Shorts 1
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Noto Serif CJK JP,92,&H006EC3E8,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,8,60,60,170,1
+Style: Sub,Noto Serif CJK JP,52,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,2,2,70,70,280,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:03.00,Hook,,0,0,0,,ソウルには、\N別の名前があった
+
+Dialogue: 0,0:00:00.00,0:00:05.39,Sub,,0,0,0,,1935年、ソウルはなぜソウルと\N呼ばれなかったのでしょうか。
+Dialogue: 0,0:00:05.39,0:00:10.42,Sub,,0,0,0,,1935年のソウルは、ソウルとは\N呼ばれていませんでした。
+Dialogue: 0,0:00:10.42,0:00:13.84,Sub,,0,0,0,,ドラマの舞台は京城（キョンソン）です。
+Dialogue: 0,0:00:13.84,0:00:19.41,Sub,,0,0,0,,この街はもともと、朝鮮と大韓帝国の都、\N漢城（ハンソン）でした。
+Dialogue: 0,0:00:19.41,0:00:30.91,Sub,,0,0,0,,しかし1910年、日本が朝鮮を併合すると、\N漢城は京城と名前を変えられ、\N京畿道（キョンギド）の下の一つの都市へと\N格下げされました。
+Dialogue: 0,0:00:30.91,0:00:39.72,Sub,,0,0,0,,京城という言葉自体は昔から都を\N意味していましたが、公式の都市名に\Nなったのは植民地行政の結果でした。
+Dialogue: 0,0:00:39.72,0:00:48.71,Sub,,0,0,0,,だから1935年という年と京城という\N名前だけで、この物語がどんな時代に\N立っているのかが分かるのです。

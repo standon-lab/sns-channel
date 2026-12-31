@@ -1,0 +1,24 @@
+[Script Info]
+Title: Hyeonhok Shorts 1
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Noto Serif CJK KR,104,&H006EC3E8,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,8,60,60,170,1
+Style: Sub,Noto Serif CJK KR,56,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,2,2,70,70,280,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:03.00,Hook,,0,0,0,,Seoul Had\NAnother Name
+
+Dialogue: 0,0:00:00.00,0:00:03.02,Sub,,0,0,0,,Why wasn't Seoul called Seoul in 1935?
+Dialogue: 0,0:00:03.02,0:00:05.87,Sub,,0,0,0,,In 1935, Seoul was not called Seoul.
+Dialogue: 0,0:00:05.87,0:00:08.41,Sub,,0,0,0,,The drama is set in Gyeongseong.
+Dialogue: 0,0:00:08.41,0:00:14.12,Sub,,0,0,0,,This city was once Hanseong,\Nthe capital of Joseon and the Korean Empire.
+Dialogue: 0,0:00:14.12,0:00:23.80,Sub,,0,0,0,,But in 1910, when Japan annexed Korea,\NHanseong was renamed Gyeongseong\Nand demoted to just one city\Nunder Gyeonggi Province.
+Dialogue: 0,0:00:23.80,0:00:33.33,Sub,,0,0,0,,The word Gyeongseong had long meant\N"the capital," but it became the city's\Nofficial name through colonial administration.
+Dialogue: 0,0:00:33.33,0:00:40.71,Sub,,0,0,0,,So the year 1935 and the name\NGyeongseong alone tell you exactly\Nwhat era this story stands in.

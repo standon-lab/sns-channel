@@ -1,0 +1,24 @@
+[Script Info]
+Title: Korea BB Hyeonhok Shorts 3
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Noto Serif CJK JP,92,&H0076C4E8,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,4,2,8,60,60,170,1
+Style: Bottom,Noto Sans CJK JP,54,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.5,1.5,2,70,70,270,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:03.00,Hook,,0,0,0,,{\fad(150,150)}1935年京城のホテル
+Dialogue: 0,0:00:00.00,0:00:05.82,Bottom,,0,0,0,,{\fad(120,120)}1935年の京城で、大きなホテルは\Nどんな場所だったのでしょうか。
+Dialogue: 0,0:00:05.82,0:00:08.91,Bottom,,0,0,0,,{\fad(120,120)}1935年京城の夜は\Nモダンでした。
+Dialogue: 0,0:00:08.91,0:00:16.91,Bottom,,0,0,0,,{\fad(120,120)}路面電車が走り、百貨店の\Nエレベーターが上下し、カフェでは\Nコーヒーと音楽が流れていました。
+Dialogue: 0,0:00:16.91,0:00:22.00,Bottom,,0,0,0,,{\fad(120,120)}大きなホテルは、そのモダンな\N世界の中心にある場所でした。
+Dialogue: 0,0:00:22.00,0:00:25.82,Bottom,,0,0,0,,{\fad(120,120)}旅行者と商売人、噂と秘密が\N集まる場所です。
+Dialogue: 0,0:00:25.82,0:00:29.82,Bottom,,0,0,0,,{\fad(120,120)}ドラマの南門ホテルも、\Nまさにそんな場所です。
+Dialogue: 0,0:00:29.82,0:00:37.27,Bottom,,0,0,0,,{\fad(120,120)}ただ、忘れてはならないのは、\Nこの華やかな夜が植民地の\N都市の夜だったという事実です。
+Dialogue: 0,0:00:37.27,0:00:42.54,Bottom,,0,0,0,,{\fad(120,120)}輝くホテルの窓の下には、\N名前まで変えられた街がありました。
