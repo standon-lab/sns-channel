@@ -12,3 +12,17 @@
 - 04.AI
 
 ---
+### 쇼츠추가시 
+
+**쇼츠커버이미지 보기**
+```html
+<table>
+  <tr>
+    <td><img src="./" width="300"></td>
+    <td><img src="./" width="300"></td>
+    <td><img src="./" width="300"></td>
+  </tr>
+<table>
+```
+
+---
