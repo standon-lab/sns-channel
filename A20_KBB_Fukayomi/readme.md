@@ -1,8 +1,24 @@
+### 배포글 이미지 삽입
+
+- INDEX 아래 복붙
+
+```html
+<table>
+  <tr align="center">
+    <td><img src="./cover-en.jpg" width="300"></td>
+    <td><img src="./cover-jp.jpg" width="300"></td>
+    <td><img src="./cover-kr.jpg" width="300"></td>
+  </tr>
+</table>
+
+<img src="./contact-sheet.jpg">
+```
+
+
 ### 조회수 & 팔로워 증대방안
 
 
 - 댓글홍보
-
 
 **KR**
 ```

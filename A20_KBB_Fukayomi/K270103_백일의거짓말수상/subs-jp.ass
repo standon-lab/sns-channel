@@ -1,0 +1,23 @@
+[Script Info]
+Title: 100 Days Awards
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Noto Serif CJK JP,100,&H006EC3E8,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,8,60,60,170,1
+Style: Sub,Noto Serif CJK JP,56,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,2,2,70,70,280,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:03.00,Hook,,0,0,0,,終わったのに\N賞は続いた
+
+Dialogue: 0,0:00:00.00,0:00:03.80,Sub,,0,0,0,,11月に終わったのに、賞は続きま\Nした。
+Dialogue: 0,0:00:03.80,0:00:10.40,Sub,,0,0,0,,キム・ユジョンが『100日の嘘』\NでAAA今年の女優賞の大賞を受賞\N。
+Dialogue: 0,0:00:10.40,0:00:14.20,Sub,,0,0,0,,作品はAPANで作品賞と脚本賞の\N2冠。
+Dialogue: 0,0:00:14.20,0:00:19.60,Sub,,0,0,0,,TIME誌は2026年最高のKド\Nラマ1位に選びました。
+Dialogue: 0,0:00:19.60,0:00:22.80,Sub,,0,0,0,,1932年京城、スリから密偵へ。
+Dialogue: 0,0:00:22.80,0:00:25.60,Sub,,0,0,0,,世界が注目するのも当然です。

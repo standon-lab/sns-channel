@@ -1,0 +1,23 @@
+[Script Info]
+Title: 100 Days Awards
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Noto Serif CJK KR,100,&H006EC3E8,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,8,60,60,170,1
+Style: Sub,Noto Serif CJK KR,56,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,2,2,70,70,280,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:03.00,Hook,,0,0,0,,It Ended.\NThe Awards Didn\'t.
+
+Dialogue: 0,0:00:00.00,0:00:03.20,Sub,,0,0,0,,It ended in November. The awards\Nkept coming.
+Dialogue: 0,0:00:03.20,0:00:09.47,Sub,,0,0,0,,Kim You-jung won the AAA Best\NActress of the Year grand prize\Nfor 100 Days of Deception.
+Dialogue: 0,0:00:09.47,0:00:14.74,Sub,,0,0,0,,Then the drama won Best Drama\Nand Best Screenplay at the APAN\NStar Awards.
+Dialogue: 0,0:00:14.74,0:00:18.30,Sub,,0,0,0,,TIME even named it the number\None K-drama of 2026.
+Dialogue: 0,0:00:18.30,0:00:21.43,Sub,,0,0,0,,A pickpocket turned spy in 1932\NGyeongseong.
+Dialogue: 0,0:00:21.43,0:00:23.85,Sub,,0,0,0,,No wonder the world kept\Nwatching.
