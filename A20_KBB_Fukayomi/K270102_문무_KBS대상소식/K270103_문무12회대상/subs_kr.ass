@@ -1,0 +1,23 @@
+[Script Info]
+Title: Munmu 12 of 28
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Noto Serif CJK KR,100,&H006EC3E8,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,8,60,60,170,1
+Style: Sub,Noto Serif CJK KR,56,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,2,2,70,70,280,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:03.00,Hook,,0,0,0,,결말도 전에\N대상부터?
+
+Dialogue: 0,0:00:00.00,0:00:01.81,Sub,,0,0,0,,결말도 전에 대상부터?
+Dialogue: 0,0:00:01.81,0:00:07.69,Sub,,0,0,0,,문무는 총 28부작인데, 12월\N31일까지 방송된 건\N12회뿐이었어요.
+Dialogue: 0,0:00:07.69,0:00:13.87,Sub,,0,0,0,,그날 밤 연개소문을 연기한 장혁이\NKBS 연기대상 공동 대상을\N받았습니다.
+Dialogue: 0,0:00:13.87,0:00:18.54,Sub,,0,0,0,,아직 16회가 남았고, 13회는\N1월 2일에 방송됐어요.
+Dialogue: 0,0:00:18.54,0:00:22.92,Sub,,0,0,0,,12회는 자체 최고 시청률\N5.6%를 찍은 직후였죠.
+Dialogue: 0,0:00:22.92,0:00:27.44,Sub,,0,0,0,,이야기는 끝나지 않았는데,\N트로피는 먼저 결정됐습니다.

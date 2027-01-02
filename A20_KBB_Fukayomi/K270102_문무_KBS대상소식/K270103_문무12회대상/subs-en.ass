@@ -1,0 +1,23 @@
+[Script Info]
+Title: Munmu 12 of 28
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Noto Serif CJK KR,100,&H006EC3E8,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,8,60,60,170,1
+Style: Sub,Noto Serif CJK KR,56,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,2,2,70,70,280,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:03.00,Hook,,0,0,0,,A Grand Prize\NBefore the Ending?
+
+Dialogue: 0,0:00:00.00,0:00:02.52,Sub,,0,0,0,,A grand prize before the ending?
+Dialogue: 0,0:00:02.52,0:00:08.26,Sub,,0,0,0,,Sword & Silence is planned for\N28 episodes. By Dec 31, only 12\Nhad aired.
+Dialogue: 0,0:00:08.26,0:00:14.16,Sub,,0,0,0,,That night, Jang Hyuk shared the\NKBS grand prize for playing Yeon\NGaesomun.
+Dialogue: 0,0:00:14.16,0:00:18.72,Sub,,0,0,0,,16 episodes were still to come.\NEpisode 13 aired on Jan 2.
+Dialogue: 0,0:00:18.72,0:00:22.65,Sub,,0,0,0,,Episode 12 had just hit its best\Nrating yet: 5.6%.
+Dialogue: 0,0:00:22.65,0:00:26.66,Sub,,0,0,0,,The story was not finished. The\Ntrophy already was.
